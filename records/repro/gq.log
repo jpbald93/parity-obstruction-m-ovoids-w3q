@@ -1,0 +1,14 @@
+W(3,3): (s,t)=(3,3), v=40, lines=40, rank2(N)=25, rank2(A)=16, dim S=16, (R): True; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [2]; 0.0 s
+Q(4,3) (dual of W(3,3)): (s,t)=(3,3), v=40, lines=40, rank2(N)=25, rank2(A)=10, dim S=16, (R): False; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [2]; 0.0 s
+W(3,5): (s,t)=(5,5), v=156, lines=156, rank2(N)=91, rank2(A)=66, dim S=66, (R): True; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [2]; 0.0 s
+Q(4,5) (dual of W(3,5)): (s,t)=(5,5), v=156, lines=156, rank2(N)=91, rank2(A)=26, dim S=66, (R): False; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [2]; 0.0 s
+W(3,7): (s,t)=(7,7), v=400, lines=400, rank2(N)=225, rank2(A)=176, dim S=176, (R): True; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [2]; 0.0 s
+Q(4,7) (dual of W(3,7)): (s,t)=(7,7), v=400, lines=400, rank2(N)=225, rank2(A)=50, dim S=176, (R): False; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [2]; 0.0 s
+W(3,11): (s,t)=(11,11), v=1464, lines=1464, rank2(N)=793, rank2(A)=672, dim S=672, (R): True; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [2]; 0.2 s
+Q(4,11) (dual of W(3,11)): (s,t)=(11,11), v=1464, lines=1464, rank2(N)=793, rank2(A)=122, dim S=672, (R): False; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [2]; 0.2 s
+Q^-(5,3): (s,t)=(3,9), v=112, lines=280, rank2(N)=91, rank2(A)=22, dim S=22, (R): True; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [0]; 0.0 s
+H(3,3^2) (dual of Q^-(5,3)): (s,t)=(9,3), v=280, lines=112, rank2(N)=91, rank2(A)=70, dim S=190, (R): False; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [0]; 0.0 s
+Q^-(5,5): (s,t)=(5,25), v=756, lines=3276, rank2(N)=651, rank2(A)=106, dim S=106, (R): True; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [2]; 0.2 s
+H(3,5^2) (dual of Q^-(5,5)): (s,t)=(25,5), v=3276, lines=756, rank2(N)=651, rank2(A)=546, dim S=2626, (R): False; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [2]; 0.4 s
+Q^-(5,7): (s,t)=(7,49), v=2752, lines=17200, rank2(N)=2451, rank2(A)=302, dim S=302, (R): True; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [0]; 3.9 s
+H(3,7^2) (dual of Q^-(5,7)): (s,t)=(49,7), v=17200, lines=2752, rank2(N)=2451, rank2(A)=2150, dim S=14750, (R): False; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [0]; 12.7 s

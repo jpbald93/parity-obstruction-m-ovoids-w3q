@@ -1,0 +1,6 @@
+W(3,9): 820 points, 820 totally isotropic lines, 10 points on each line, 10 lines on each point
+the set has 246 points; numbers of totally isotropic lines by intersection size: {3: 820}
+every point of the set is perpendicular to 21 points of the set, every other point to 30
+h is symplectic, has order 5 on the points, fixes 10 points (a hyperbolic line: True) and maps the set to itself
+points of the set on the fixed line: 6
+VERIFIED: the set is a 3-ovoid of W(3,9)

@@ -1,0 +1,11 @@
+**Verdict: minor revision** — Lemma 2.6 needs a local correction for nonprime \(q\); the remaining issues concern scope and verification reporting.
+
+**F1 (minor) — §2.2, Lemma 2.6.** A nontrivial additive character \(\psi_0\) of \(\mathrm{GF}(q)\) can be trivial on the prime field \(\mathrm{GF}(p)\). In that case \(\psi_0(\operatorname{Tr}(a\cdot u))=1\) for every \(a,u\), so the asserted parametrisation does not exhaust the characters. Take \(\psi_0\) to be a nontrivial character **of \(\mathrm{GF}(p)\)** and specify \(\operatorname{Tr}_{q/p}\). Nondegeneracy of the trace pairing then gives the parametrisation, and the choice \(a\cdot w=0\) works as written.
+
+**F2 (minor) — Abstract.** “Every set meeting all totally isotropic lines with the same parity is such a sum” refers back to a sum of an **odd** number of neighbourhoods. Even-line-parity sets, including the empty set, cannot have such a representation. State that every constant-parity set is a neighbourhood sum and that the parity of the number of summands equals its line parity.
+
+**F3 (minor) — §1.1.** “For odd \(m\) with \(3\le m\le q-2\) nothing seemed to be known” still includes the known odd value \(m=(q+1)/2\) when \(q\equiv1\pmod4\), for example \(m=3\) at \(q=5\). The later summary excludes this value, but the historical sentence itself does not.
+
+**F4 (minor) — Abstract, §§5 and 7.** The abstract groups Corollary 2.11 among results formalised conditional on (R), although `rankA_of_rankN` also assumes the numerical formula for \(\operatorname{rank}_2(N)\). Conversely, §5 (“The Lean form of Theorem 1.1 is therefore conditional on (R)”) and the opening of §7 give the unconditional given-sum result too narrow a scope. Use the clause-by-clause descriptions already present in the statement sheet.
+
+**F5 (minor) — §5 and VERIFICATION.** The mutation tables still count three heartbeat timeouts as “rejected” or “killed,” contrary to the explanation that a timeout is not a rejection. Report 87 errors, three inconclusive timeouts and one survivor. VERIFICATION’s closing claim that “Layers 1–8 verify the proofs” likewise conflates kernel checking with diagnostics and witness search. Its battery heading should also distinguish records carried forward from `6fcf637` from checks actually rerun at `fae70f1`.

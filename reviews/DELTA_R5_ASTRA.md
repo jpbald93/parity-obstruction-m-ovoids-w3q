@@ -1,0 +1,7 @@
+**Verdict: minor revision** — The remaining issues concern attribution, access to the verification artifacts, and the scope of a few statements rather than the parity argument or the printed \(q=9\) construction.
+
+1. **§§1.1 and 6:** The distinction between answering the question in [4] and not settling its larger-characteristic conjecture is central to the paper, yet §6 says neither formulation was checked against [4]. Verify the wording in §9 of [4] and quote the relevant sentences. Likewise, check the code dimensions in [1] before describing the overlap with Proposition 2.3 as merely possible.
+2. **§5:** The commit and checksums identify the artifacts once obtained, but the text still gives no way to obtain the deposit. Supply an archive link, an identifiable journal supplement, or an interim request address; a DOI is not essential.
+3. **§1.1:** “So the open values are now” includes cases settled later in the same section by Theorem 1.2 and [2]. The range is correct as a description of what **Theorem 1.1 leaves undecided**, not of what remains open.
+4. **§2 opening:** “This section … uses only the definition of \(W(3,q)\)” conflicts with §2.6, which treats higher rank and invokes [16]. Restrict the claim to the geometric facts about \(W(3,q)\) needed for the first proof.
+5. **§5:** “No Lean proof of the counting axioms of `GQ` is given” is too broad: constructing `gq11 : GQ 1 1` supplies proofs of those fields for that model. The missing proof is that the concrete geometry \(W(3,q)\) satisfies the fields.

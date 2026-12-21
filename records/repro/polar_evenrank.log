@@ -1,0 +1,10 @@
+W(5,3): rank n=3, v=364, k=120, lambda=38, mu=40, r=8, s=-10, f=195, g=168; rank2(A)=168; g+1=169, f+1=196; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 0.0 s
+W(5,5): rank n=3, v=3906, k=780, lambda=154, mu=156, r=24, s=-26, f=2015, g=1890; rank2(A)=1890; g+1=1891, f+1=2016; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 0.6 s
+Q-(7,3): rank n=3, v=1066, k=336, lambda=92, mu=112, r=8, s=-28, f=819, g=246; rank2(A)=246; g+1=247, f+1=820; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 0.0 s
+Q-(7,5): rank n=3, v=19406, k=3780, lambda=654, mu=756, r=24, s=-126, f=16275, g=3130; rank2(A)=3130; g+1=3131, f+1=16276; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 17.9 s
+W(7,3): rank n=4, v=3280, k=1092, lambda=362, mu=364, r=26, s=-28, f=1680, g=1599; rank2(A)=1600; g+1=1600, f+1=1681; rank2(A)=g+1: True; rank2(A)=f+1: False; k mod 4=0; 0.4 s
+Q-(9,3): rank n=4, v=9760, k=3198, lambda=1010, mu=1066, r=26, s=-82, f=7380, g=2379; rank2(A)=2380; g+1=2380, f+1=7381; rank2(A)=g+1: True; rank2(A)=f+1: False; k mod 4=2; 4.0 s
+Q+(5,3): rank n=3, v=130, k=48, lambda=20, mu=16, r=8, s=-4, f=39, g=90; rank2(A)=38; g+1=91, f+1=40; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 0.0 s
+Q+(7,3): rank n=4, v=1120, k=390, lambda=146, mu=130, r=26, s=-10, f=300, g=819; rank2(A)=300; g+1=820, f+1=301; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=2; 0.1 s
+Q(6,3): rank n=3, v=364, k=120, lambda=38, mu=40, r=8, s=-10, f=195, g=168; rank2(A)=90; g+1=169, f+1=196; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 0.0 s
+Q(8,3): rank n=4, v=3280, k=1092, lambda=362, mu=364, r=26, s=-28, f=1680, g=1599; rank2(A)=820; g+1=1600, f+1=1681; rank2(A)=g+1: False; rank2(A)=f+1: False; k mod 4=0; 0.4 s

@@ -1,0 +1,4 @@
+q=3: v=40, rank2(N)=25 [(q^3+2q^2+q+2)/2=25], rank2(A)=16 [(q^3+q+2)/2=16], (R) holds: True; q mod 4 = 3; 0.0 s
+q=5: v=156, rank2(N)=91 [(q^3+2q^2+q+2)/2=91], rank2(A)=66 [(q^3+q+2)/2=66], (R) holds: True; q mod 4 = 1; 0.0 s
+q=7: v=400, rank2(N)=225 [(q^3+2q^2+q+2)/2=225], rank2(A)=176 [(q^3+q+2)/2=176], (R) holds: True; q mod 4 = 3; 0.1 s
+q=11: v=1464, rank2(N)=793 [(q^3+2q^2+q+2)/2=793], rank2(A)=672 [(q^3+q+2)/2=672], (R) holds: True; q mod 4 = 3; 0.6 s

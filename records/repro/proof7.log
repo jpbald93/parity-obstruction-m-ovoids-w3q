@@ -1,0 +1,4 @@
+q=3: v=40; rank2(N)=25, rank2(A)=16, v-rank2(N)+1=16, spanning: True; all checks passed; odd sets have size = 0 mod 4, an m-ovoid with m odd has size = 2 mod 4 -> NO m-ovoid with m odd  [0.0 s]
+q=5: v=156; rank2(N)=91, rank2(A)=66, v-rank2(N)+1=66, spanning: True; all checks passed; odd sets have size = 2 mod 4, an m-ovoid with m odd has size = 2 mod 4 -> no conclusion  [0.1 s]
+q=7: v=400; rank2(N)=225, rank2(A)=176, v-rank2(N)+1=176, spanning: True; all checks passed; odd sets have size = 0 mod 4, an m-ovoid with m odd has size = 2 mod 4 -> NO m-ovoid with m odd  [0.7 s]
+q=11: v=1464; rank2(N)=793, rank2(A)=672, v-rank2(N)+1=672, spanning: True; all checks passed; odd sets have size = 0 mod 4, an m-ovoid with m odd has size = 2 mod 4 -> NO m-ovoid with m odd  [13.2 s]

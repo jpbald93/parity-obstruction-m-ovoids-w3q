@@ -1,0 +1,5 @@
+**Verdict: minor revision** — The remaining issues concern the scope of the Lean claims, the statement of the open cases, and access to the verification artifacts; none changes the parity obstruction or the \(q=9\) construction.
+
+1. The abstract and §7 still list Corollaries 2.8, 2.10 and 2.24 as proved in Lean conditional on (R), without the qualifications in §5. Only the non-existence clause of 2.8 is formalised; §5 labels the doubly-even clause of 2.10 as prose; and the Lean statement for 2.24 additionally assumes a spread of the specified size, membership in \(S\), and line parity one. Use the same clause-level descriptions in the summaries.
+2. In §1.1, the sentence “So the open values are now the odd \(m\ne(q+1)/2\) for \(q\equiv1\pmod4\)” drops the range \(3\le m\le q-2\) given earlier. As written it includes \(m=1\) and \(m=q\), both ruled out by Lemma 3.2.
+3. The manuscript gives a Lean commit hash and paths within the deposit, but no repository URL, deposit DOI, or accession identifying where to obtain them. Add a retrieval link alongside the pin so readers can run the independent checks.

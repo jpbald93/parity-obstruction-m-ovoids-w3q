@@ -1,0 +1,9 @@
+q=3: v=40; rank2(N)=25 (formula 25); rank2(A)=16 (formula 16); (R) holds: True; 0.0 s
+  q=3 exhaustive S: eps=0 {0: 1, 8: 45, 12: 720, 16: 6930, 20: 17376, 24: 6930, 28: 720, 32: 45, 40: 1}
+  q=3 exhaustive S: eps=1 {12: 400, 16: 8640, 20: 14688, 24: 8640, 28: 400}
+q=5: v=156; rank2(N)=91 (formula 91); rank2(A)=66 (formula 66); (R) holds: True; 0.0 s
+  q=5: 20000 random S-elements: odd-size mod4 {2: 9930}, even-size mod4 {0: 10070}; 7140 pairwise intersections all even
+q=7: v=400; rank2(N)=225 (formula 225); rank2(A)=176 (formula 176); (R) holds: True; 0.1 s
+  q=7: 20000 random S-elements: odd-size mod4 {0: 9931}, even-size mod4 {0: 10069}; 7140 pairwise intersections all even
+q=11: v=1464; rank2(N)=793 (formula 793); rank2(A)=672 (formula 672); (R) holds: True; 0.8 s
+  q=11: 4000 random S-elements: odd-size mod4 {0: 2011}, even-size mod4 {0: 1989}; 7140 pairwise intersections all even

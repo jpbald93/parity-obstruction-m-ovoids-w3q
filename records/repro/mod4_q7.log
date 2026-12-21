@@ -1,0 +1,3 @@
+q=7 |l n X| = 2 mod 4 (m=2,6): free dimension 175; the 400 quadratics have rank 224 (non-constant parts); 176 dependencies, with constants [0] -> no degree-2 certificate
+q=7 |l n X| = 1 mod 4 (m=1,5): free dimension 175; the 400 quadratics have rank 224 (non-constant parts); 176 dependencies, with constants [0, 1] -> CERTIFICATE: no such set
+q=7 |l n X| = 3 mod 4 (m=3,7): free dimension 175; the 400 quadratics have rank 224 (non-constant parts); 176 dependencies, with constants [0, 1] -> CERTIFICATE: no such set

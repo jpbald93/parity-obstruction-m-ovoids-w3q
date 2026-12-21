@@ -1,0 +1,5 @@
+W(3,9): 820 points and lines; q mod 8 = 1
+  m = 1 mod 4: free dimension 369; rank of the quadratic conditions 450; no degree-2 certificate  [13 s]
+  m = 3 mod 4: free dimension 369; rank of the quadratic conditions 450; no degree-2 certificate  [23 s]
+  m = 2 mod 4: free dimension 369; rank of the quadratic conditions 450; no degree-2 certificate  [33 s]
+  m = 0 mod 4: free dimension 369; rank of the quadratic conditions 450; no degree-2 certificate  [43 s]

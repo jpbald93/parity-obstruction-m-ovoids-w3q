@@ -1,0 +1,4 @@
+q=3: dim D0 = 6, dim G0 = 6, q(q-1)^2/2 = 6; G0 = D0: True; dim span{X_P} = 16; G0 inside span{X_P}: True
+q=5: dim D0 = 40, dim G0 = 40, q(q-1)^2/2 = 40; G0 = D0: True; dim span{X_P} = 66; G0 inside span{X_P}: True
+q=7: dim D0 = 126, dim G0 = 126, q(q-1)^2/2 = 126; G0 = D0: True; dim span{X_P} = 176; G0 inside span{X_P}: True
+q=11: dim D0 = 550, dim G0 = 550, q(q-1)^2/2 = 550; G0 = D0: True; dim span{X_P} = 672; G0 inside span{X_P}: True

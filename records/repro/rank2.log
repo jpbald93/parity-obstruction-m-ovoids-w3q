@@ -1,0 +1,5 @@
+q=3: v=40, rank2(N)=25 (formula (q^3+2q^2+q+2)/2 = 25), rank2(A)=16 (v-rank2(N)+1 = 16, (q^3+q+2)/2 = 16); equal: True; 0.0 s
+q=5: v=156, rank2(N)=91 (formula (q^3+2q^2+q+2)/2 = 91), rank2(A)=66 (v-rank2(N)+1 = 66, (q^3+q+2)/2 = 66); equal: True; 0.2 s
+q=7: v=400, rank2(N)=225 (formula (q^3+2q^2+q+2)/2 = 225), rank2(A)=176 (v-rank2(N)+1 = 176, (q^3+q+2)/2 = 176); equal: True; 1.7 s
+q=11: v=1464, rank2(N)=793 (formula (q^3+2q^2+q+2)/2 = 793), rank2(A)=672 (v-rank2(N)+1 = 672, (q^3+q+2)/2 = 672); equal: True; 35.0 s
+q=13: v=2380, rank2(N)=1275 (formula (q^3+2q^2+q+2)/2 = 1275), rank2(A)=1106 (v-rank2(N)+1 = 1106, (q^3+q+2)/2 = 1106); equal: True; 107.8 s

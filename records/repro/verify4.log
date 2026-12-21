@@ -1,0 +1,10 @@
+W(7,3): v=3280 k=1092 lambda=362 mu=364 r=26 sigma=28 f=1680 g=1599 theta=82 [n-1]=13 v2(sigma+r)=1
+  (2) rank2(A) = 1600 (bitset code), 1600 (numpy code); g+1 = 1600; equal: True  [1 s]
+  (3) 60 random generators (40 points each): |G meet X_P| = [n-1] (mod 2) and row of M' has generator sum [n-1]: True
+  (4) 40 random integer vectors t: x=M't is a weighted m-ovoid with m=[n-1]*sum(t), t.x even, x.x = sigma*m*sum(t)-(sigma+r)(t.x), [n-1] x.x = sigma m^2 (mod 4): True
+  (5) 300 random sums modulo 2 of sets X_P: size = |T|k (mod 4) and generator parity = |T|[n-1] (mod 2): True  [1 s]
+Q-(9,3): v=9760 k=3198 lambda=1010 mu=1066 r=26 sigma=82 f=7380 g=2379 theta=244 [n-1]=13 v2(sigma+r)=2
+  (2) rank2(A) = 2380 (bitset code), 2380 (numpy code); g+1 = 2380; equal: True  [7 s]
+  (3) 60 random generators (40 points each): |G meet X_P| = [n-1] (mod 2) and row of M' has generator sum [n-1]: True
+  (4) 40 random integer vectors t: x=M't is a weighted m-ovoid with m=[n-1]*sum(t), t.x even, x.x = sigma*m*sum(t)-(sigma+r)(t.x), [n-1] x.x = sigma m^2 (mod 8): True
+  (5) 300 random sums modulo 2 of sets X_P: size = |T|k (mod 4) and generator parity = |T|[n-1] (mod 2): True  [8 s]

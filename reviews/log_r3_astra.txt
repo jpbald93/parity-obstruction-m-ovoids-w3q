@@ -1,0 +1,1 @@
+ok: gpt-6.2-astra -> AFM/PaperMOvoidA/reviews/DELTA_R3_ASTRA.md (2297 chars, 28s) usage={'prompt_tokens': 30263, 'completion_tokens': 1505, 'total_tokens': 31768, 'prompt_tokens_details': {'cached_tokens': 0}}

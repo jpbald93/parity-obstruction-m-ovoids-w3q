@@ -1,0 +1,3 @@
+q=3 |l n X| = 2 mod 4: free dimension 15; the 40 quadratics have rank 24 (non-constant parts); 16 dependencies, with constants [0] -> no degree-2 certificate
+q=3 |l n X| = 1 mod 4: free dimension 15; the 40 quadratics have rank 24 (non-constant parts); 16 dependencies, with constants [0, 1] -> CERTIFICATE: no such set
+q=3 |l n X| = 3 mod 4: free dimension 15; the 40 quadratics have rank 24 (non-constant parts); 16 dependencies, with constants [0, 1] -> CERTIFICATE: no such set

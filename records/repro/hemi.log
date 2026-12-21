@@ -1,0 +1,2 @@
+Q-(5,3): 10 distinct 2-ovoids from the solver; 4000 intersections |g(O) meet O'|: sizes {0: 3, 16: 187, 20: 273, 24: 565, 28: 1448, 32: 699, 36: 438, 40: 369, 56: 18}
+   all divisible by 4: True

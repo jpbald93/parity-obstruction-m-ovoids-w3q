@@ -1,0 +1,2 @@
+q=3: sets meeting all t.i. lines oddly, by size: {12: 400, 16: 8640, 20: 14688, 24: 8640, 28: 400}
+q=3: sets meeting all t.i. lines evenly, by size: {0: 1, 8: 45, 12: 720, 16: 6930, 20: 17376, 24: 6930, 28: 720, 32: 45, 40: 1}

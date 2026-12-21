@@ -1,0 +1,6 @@
+W(5,3): 364 points, 1120 generators with 13 points each (expected 1120)
+X_P meets generators in [4, 12] points; |X_P| = 120
+m = 0 mod 4: rank2(N)=196, free dimension 168; quadratic conditions: rank 195; no degree-2 certificate
+m = 1 mod 4: rank2(N)=196, free dimension 168; quadratic conditions: rank 195; no degree-2 certificate
+m = 2 mod 4: rank2(N)=196, free dimension 168; quadratic conditions: rank 195; no degree-2 certificate
+m = 3 mod 4: rank2(N)=196, free dimension 168; quadratic conditions: rank 195; no degree-2 certificate

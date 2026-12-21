@@ -1,0 +1,2 @@
+H(4,3^2): (s,t)=(9,27), v=2440, lines=6832, rank2(N)=1891, rank2(A)=550, dim S=550, (R): True; s(t+1) mod 4 = 0; m(st+1) mod 4 for m odd: [0]; 1.3 s
+dual of H(4,3^2): (s,t)=(27,9), v=6832, lines=2440, rank2(N)=1891, rank2(A)=1342, dim S=4942, (R): False; s(t+1) mod 4 = 2; m(st+1) mod 4 for m odd: [0]; 2.5 s

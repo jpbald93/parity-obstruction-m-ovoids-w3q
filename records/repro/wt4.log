@@ -1,0 +1,12 @@
+q=3: GF(2)-rank of the incidence matrix 25, dimension of the space of even sets 15; 20000 random samples:
+   |X| mod 4 for odd sets  : {0: 20000}
+   |Y| mod 4 for even sets : {0: 20000}
+q=5: GF(2)-rank of the incidence matrix 91, dimension of the space of even sets 65; 20000 random samples:
+   |X| mod 4 for odd sets  : {2: 20000}
+   |Y| mod 4 for even sets : {0: 20000}
+q=7: GF(2)-rank of the incidence matrix 225, dimension of the space of even sets 175; 20000 random samples:
+   |X| mod 4 for odd sets  : {0: 20000}
+   |Y| mod 4 for even sets : {0: 20000}
+q=11: GF(2)-rank of the incidence matrix 793, dimension of the space of even sets 671; 20000 random samples:
+   |X| mod 4 for odd sets  : {0: 20000}
+   |Y| mod 4 for even sets : {0: 20000}

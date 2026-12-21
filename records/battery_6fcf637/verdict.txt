@@ -1,0 +1,17 @@
+| check | result |
+|---|---|
+| gate (layer 1) | PASS (21 declarations, standard axioms only) |
+| tamper (layer 2) | 6/6 planted defects rejected, ALL TAMPERING TESTS REJECTED |
+| baseline build | 3 of 3 files ok |
+| conclusion mutations (layer 4) | **90/91 rejected** (87 by error, 3 by timeout/heartbeat); 1 SURVIVED, 0 unattributed |
+| contradiction probe (layer 5) | 0 contradictory, 23 probed ok — no-hyp 29 |
+| satisfiability (layer 8) | 6/52 certified [2 with hypotheses, 3 hypothesis-free binders, 1 closed], 46 unresolved, 0 stmt-invalid |
+| satisfiability by linked hand-written witness (layer 8b, separate) | 0 theorems linked (0 not certified by layer 8); 0 rejected claims; layer 8 + 8b: 6/52 credited, 46 unresolved |
+| hypothesis ablation (layer 6) | 25 needed, **0 unused**, 0 skipped, 0 timeout; bad controls 0 |
+| linter, library (layer 7) | 0 warnings in 3 files |
+| linter, scratch (layer 7) | 0 warnings in 0 files |
+| bridge inventory (layer 9) | 21 notions, 3 has-bridge, 18 NO-BRIDGE (see inventory.md) |
+
+mutation survivors (classify by hand): `no_mod4_c_spread` [False->True@5] 
+
+satisfiability not certified (recorded as unresolved, not success): `bridge_mem_Ssub` (unresolved), `bridge_XP` (unresolved), `bridge_Nmap_apply` (unresolved), `bridge_sumXP_apply` (unresolved), `bridge_IsMOvoid` (unresolved), `bridge_ConditionR_iff_rank` (unresolved), `bridge_dot_eq` (unresolved), `card_XP` (unresolved), `mem_XP` (unresolved), `mem_linePts` (unresolved), `mem_linesThrough` (unresolved), `XP_inter_even` (unresolved), `mem_Ssub_iff` (unresolved), `Nf_chi` (unresolved), `chi_XP_Nf` (unresolved), `chi_XP_mem_Ssub` (unresolved), `kerN_le_Ssub` (unresolved), `spanXP_le_Ssub` (unresolved), `chi_mem_spanXP` (unresolved), `finrank_ker_restrict` (unresolved), `dim_S` (unresolved), `conditionR_of_rank_eq` (unresolved), `conditionR_rank_eq` (unresolved), `supp_chi` (unresolved), `size_chi` (unresolved), `dot_eq_card_inter_supp` (unresolved), `dot_chiXP_chiXP` (unresolved), `Nf_sumXP` (unresolved), `dot_sumXP_chiXP` (unresolved), `exists_sumXP_of_mem_Ssub` (unresolved)

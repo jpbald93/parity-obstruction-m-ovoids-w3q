@@ -1,0 +1,4 @@
+ovoid_q9_m2_a.json: m'=2 -> 656 points of W(7,3); eigenvector condition for a 8-ovoid on all 3280 points: True; 300 random generators all meet it in 8 points: True
+ovoid_q9_m3_a.json: m'=3 -> 984 points of W(7,3); eigenvector condition for a 12-ovoid on all 3280 points: True; 300 random generators all meet it in 12 points: True
+ovoid_q9_m5_T.json: m'=5 -> 1640 points of W(7,3); eigenvector condition for a 20-ovoid on all 3280 points: True; 300 random generators all meet it in 20 points: True
+Theorem 2.22(c): parities of 300 intersections |g(O) meet O'| of the reduced sets: {0: 300}

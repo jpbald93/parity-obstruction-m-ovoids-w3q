@@ -1,0 +1,35 @@
+LEANCHECK movoida_lean Mon Dec 21 08:57:00 PM UTC 2026
+PASS (21 declarations, standard axioms only)
+ok odd_q_mod4_conclusion rejected
+ok gq_mod4_param rejected
+ok dim_S_value rejected
+ok rankA_value rejected
+ok spread_hypothesis rejected
+ok inter_even_conclusion rejected
+ALL 6 TAMPERING TESTS REJECTED
+2026-12-21 21:00:34 step 1 + 2a done; summary written
+2026-12-21 21:00:34 step2b jobs: 0
+2026-12-21 21:00:34 layer 8b: 0 witness links, 0 rejected claims
+2026-12-21 21:00:34 ALL DONE
+
+see inventory.md for the definition table
+GAPCHECK DONE
+linter (library): 0 warnings in 4 files
+linter (scratch): 0 warnings in 0 files
+| check | result |
+|---|---|
+| gate (layer 1) | PASS (21 declarations, standard axioms only) |
+| tamper (layer 2) | 6/6 planted defects rejected, ALL TAMPERING TESTS REJECTED |
+| baseline build | 3 of 3 files ok |
+| conclusion mutations (layer 4) | **90/91 rejected** (87 by error, 3 by timeout/heartbeat); 1 SURVIVED, 0 unattributed |
+| contradiction probe (layer 5) | 0 contradictory, 23 probed ok — no-hyp 29 |
+| satisfiability (layer 8) | 0/0 certified [0 with hypotheses, 0 hypothesis-free binders, 0 closed], 0 unresolved, 0 stmt-invalid |
+| satisfiability by linked hand-written witness (layer 8b, separate) | 0 theorems linked (0 not certified by layer 8); 0 rejected claims; layer 8 + 8b: 0/0 credited, 0 unresolved |
+| hypothesis ablation (layer 6) | 0 needed, **0 unused**, 0 skipped, 0 timeout; bad controls 0 |
+| linter, library (layer 7) | 0 warnings in 4 files |
+| linter, scratch (layer 7) | 0 warnings in 0 files |
+| bridge inventory (layer 9) | not run |
+
+mutation survivors (classify by hand): `no_mod4_c_spread` [False->True@5] 
+== REPORT $HOME/movoida_tools/leancheck/reports/movoida_lean_20261221_205700.md
+LEANCHECK DONE Mon Dec 21 09:04:36 PM UTC 2026

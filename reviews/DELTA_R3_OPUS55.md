@@ -1,0 +1,5 @@
+**Verdict: minor revision** — the round-2 fixes are applied consistently in the abstract, §1.2, §1.3, §5, VERIFICATION and STATEMENT_SHEET; one leftover sentence in §7 contradicts them, and one statement of the mod-4 results is incomplete.
+
+**F1 (minor) — §7 Limits.** The first sentence says the Lean development covers "the linear algebra and counting inequalities of Section 2 … conditional on condition (R)". This contradicts r3's own split. Theorem 1.1(a), Lemma 2.2, the given-sum clause of Lemma 2.14 and Lemma 2.1(c) are Lean unconditionally for an abstract `GQ`. Only the weight clause, Theorem 2.7 and Corollaries 2.8, 2.10, 2.11 and 2.24 are conditional on (R). "Counting inequalities" is also inaccurate: the formalised facts are exact counts and congruences, with the counts entering as structure fields. Rephrase this sentence to match §1.3 and the status table.
+
+**F2 (informational) — §5, "The mod-4 test".** For q = 7 the paragraph reports odd m (contradiction) and m ≡ 2 (mod 4) (no contradiction), but it says nothing about m ≡ 0 (mod 4). Since 4-ovoids of W(3,7) exist [4], m ≡ 0 should give no contradiction. Add that case to make the list complete.

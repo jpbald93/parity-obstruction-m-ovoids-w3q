@@ -1,0 +1,5 @@
+**Verdict: accept.** The r8 edits are consistent across §1.1, Theorem 3.3, §2.5, §5 and the verification record, and only cosmetic issues remain.
+
+1. **Quotation not shown.** §1.1 (after Theorem 1.1) and §6 say "the wording of [4, Section 9] is quoted as the draft quotes it", but the paper never reproduces that wording. Either give the quoted sentence (marked as unverified against the published text) or rephrase, e.g. "is paraphrased from the draft".
+2. **Stale review-round count.** VERIFICATION, Layer 12, says the changed text "was re-reviewed by both reviewers (round 2)". The record should say that later revisions, including r8, were re-reviewed, or else limit the claim to the round-2 text. As written, it does not cover the revision now pinned by the SHA.
+3. **Unanchored Lean name in the status table.** The §5 row for Theorem 1.1(a) cites `Nf_sumXP`, which appears nowhere else in the paper. Section 1.2, the §5 "What the Lean development proves" paragraph and the anchors list only `sumXP_size_mod4`. Add a `Parity.lean:NN` anchor and a mention of `Nf_sumXP` in §1.2, or drop it from the row.

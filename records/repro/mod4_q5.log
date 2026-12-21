@@ -1,0 +1,4 @@
+q=5 |l n X| = 2 mod 4: free dimension 65; the 156 quadratics have rank 90 (non-constant parts); 66 dependencies, with constants [0] -> no degree-2 certificate
+q=5 |l n X| = 1 mod 4: free dimension 65; the 156 quadratics have rank 90 (non-constant parts); 66 dependencies, with constants [0] -> no degree-2 certificate
+q=5 |l n X| = 3 mod 4: free dimension 65; the 156 quadratics have rank 90 (non-constant parts); 66 dependencies, with constants [0] -> no degree-2 certificate
+q=5 |l n X| = 0 mod 4: free dimension 65; the 156 quadratics have rank 90 (non-constant parts); 66 dependencies, with constants [0] -> no degree-2 certificate

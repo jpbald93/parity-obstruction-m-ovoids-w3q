@@ -1,0 +1,5 @@
+W(7,3): v=3280, g=1599, rank2(A)=1600 (g+1=1600); X_P odd on generators (200 samples): True; rank2(N) from 1704 random generators = 1681; v-g = 1681; analogue of (R) holds: True  [3 s]
+   Q-(9,3): 2000 generators, rank 1999 / 7381  [9 s]
+   Q-(9,3): 4000 generators, rank 3999 / 7381  [16 s]
+   Q-(9,3): 6000 generators, rank 5998 / 7381  [24 s]
+Q-(9,3): v=9760, g=2379, rank2(A)=2380 (g+1=2380); X_P odd on generators (200 samples): True; rank2(N) from 7391 random generators = 7381; v-g = 7381; analogue of (R) holds: True  [31 s]
