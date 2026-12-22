@@ -51,7 +51,7 @@ the manual-look list of `report.md`. The harness `verdict.txt` prints the 3 hear
   reproduces Example 2.13 exactly; random mod-4 and intersection checks pass for q = 5, 7, 9, 11, 13.
 - Nothing failed to reproduce.
 
-## Layers 10–13
+## Layers 10–15
 
 - Layer 10: `Bridge.lean`, seven bridge lemmas; gate REQUIRED 21 declarations.
 - Layer 11: `check_paper_format.py` anchors 17/17 resolve to declaration lines; `namecheck.py`
@@ -73,3 +73,17 @@ mean what the prose says; layers 9–13 narrow this gap without closing it. The 
 is unconditional for an abstract GQ; its part (c) (and the weight clause of Lemma 2.14, Theorem 2.7 and
 Corollaries 2.8, 2.10, 2.11, 2.24) is conditional on condition (R). The proof of (R) for all odd q is
 prose only; part (b) is prose and computation.
+
+## Layers 14 and 15 (2026-12-22)
+
+Run on the final text (`PAPER.md` sha256 `a9a6f232…`). `LAYER14.md` is the restatement audit: every
+numbered statement (Theorems 1.1(a)–(c), 1.2, 1.3(a),(b); Lemmas 2.1(a)–(c), 2.2, 2.4, 2.5, 2.6,
+2.14, 2.17, 2.18, 3.1, 3.2; Propositions 2.3, 2.12, 2.15, 2.21, 2.23; Theorem 2.7; Corollaries 2.8–2.11,
+2.24; Theorems 2.19, 2.20, 2.22; Example 2.13; Remarks 2.16, 2.25–2.27; Conjecture; Theorem 3.3 and
+Table 1; §5 record) against its Lean declaration, prose proof, cited source or reproduced computation,
+with the arithmetic recomputed (Proposition 2.12 rows against Corollary 2.11, Example 2.13 row sums,
+the cardinality values 246/820, the field-reduction values 8..32, q = 3 row 2^15+2^15 = 2^16). `LAYER15_CLAIMS.md`
+is the claim-by-claim table from `GATE.md` (REFRAME; 40 rows; `EXISTS-FULL`: C26 [16], C33 [12], C35 [4],
+C36 [17]; 13 `EXISTS-PARTIAL`; the rest `NONE-FOUND`; no priority claimed for the rank formulas, [1] and
+[22] not read). No mathematical finding; the Lean tree and the paper text are unchanged (the frozen §5
+names layers 1–13; adding 14–15 there would be a text edit and a PDF rebuild).

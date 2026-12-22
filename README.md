@@ -7,7 +7,8 @@
 * `GATE.md`, `SCOUT.md` — the stage-0 prior-art gate on the frozen 40-row claim sheet and its search log.
 * `STATEMENT_SHEET.md` — every numbered result and its label (Lean, Lean cond., reproduced computation,
   cited, prose, open) and its Lean declaration.
-* `VERIFICATION.md` — the Lean battery (layers 1–9), layers 10–13, reproduced computations and what was not re-run.
+* `VERIFICATION.md` — the Lean battery (layers 1–9), layers 10–15, reproduced computations and what was not re-run.
+* `LAYER14.md`, `LAYER15_CLAIMS.md` — the layer-14 restatement audit and the layer-15 claim-by-claim table from `GATE.md` (added 2026-12-22 on the final text).
 * `REPRO.md`, `records/repro/` — reproduction of the shared supplement for Paper A, with logs and SHA-256.
 * `LAYER13_BLIND.md`, `layer13/`, `records/PaperMOvoidABlind.lean` — the blind re-formalisation (writer: a
   model that wrote neither the Lean nor the reviews; extract, leak check, prompt, reply, timing).
