@@ -11,9 +11,9 @@
 * `LAYER14.md`, `LAYER15_CLAIMS.md` — the layer-14 restatement audit and the layer-15 claim-by-claim table from `GATE.md` (added 2026-12-22 on the final text).
 * `REPRO.md`, `records/repro/` — reproduction of the shared supplement for Paper A, with logs and SHA-256.
 * `LAYER13_BLIND.md`, `layer13/`, `records/PaperMOvoidABlind.lean` — the blind re-formalisation (writer: a
-  model that wrote neither the Lean nor the reviews; extract, leak check, prompt, reply, timing).
+  model that wrote neither the Lean nor the reviews; extract, leak check, reply, timing).
 * `REVIEW_TRIAGE.md`, `reviews/` — the overlapping reviewer reports (two vendors, and the third-vendor
-  full review of the final text), prompts and logs, and the disposition of every finding.
+  full review of the final text), logs and the disposition of every finding.
 * `lean/` — Lean 4 sources at the pinned commit: `MOvoidA/Parity.lean`, `MOvoidA/Model.lean` (`gq11 : GQ 1 1`),
   `MOvoidA/Bridge.lean` (layer-10 bridges), `MOvoidA.lean`, `lakefile.toml`, `lake-manifest.json`,
   `lean-toolchain`, `gate.sh`, `tests/tamper.sh`, `Check.lean`.

@@ -15,7 +15,7 @@ Corollary 2.24, with all Lean names, labels and formalisation sentences removed.
 
 Writer: **gemini-4-argon** (Genspark Gemini proxy, `generateContent`, thinkingBudget 8192), not the
 author of the Lean (written by deepseek-v4.1-flash) and not a reviewer of this paper; given only the
-extract and told to read nothing else. Prompt `layer13/prompt_blind_argon.txt`; raw reply
+extract and told to read nothing else. Blind brief not archived; raw reply
 `layer13/BLIND_RESTATEMENT_ARGON.raw.md`; timing `layer13/argon_times.txt` (39 s, 5 994 chars).
 The Lean block is `records/PaperMOvoidABlind.lean` (139 lines, 8 statements `blind_1`–`blind_8`, each
 `:= by sorry`), unedited, type-checked on the compute host: exit 0, 8 `declaration uses sorry`
